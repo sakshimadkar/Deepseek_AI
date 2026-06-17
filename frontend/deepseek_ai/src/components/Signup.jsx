@@ -29,7 +29,7 @@ function Signup() {
         setError("");
         try {
             await axios.post(
-                "http://localhost:5000/api/v1/user/signup",
+                "https://deepseek-ai-sa34.onrender.com/api/v1/user/signup",
                 formData,
                 { withCredentials: true }
             );

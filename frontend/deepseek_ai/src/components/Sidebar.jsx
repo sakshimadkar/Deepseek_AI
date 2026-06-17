@@ -12,7 +12,7 @@ function Sidebar({ onClose, theme, toggleTheme, onNewChat, currentView, setView,
     const handleLogout = async () => {
         try {
             await axios.get(
-                "http://localhost:5000/api/v1/user/logout",
+                "https://deepseek-ai-sa34.onrender.com/api/v1/user/logout",
                 { withCredentials: true }
             );
             localStorage.removeItem("user");
